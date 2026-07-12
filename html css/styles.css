@@ -1,0 +1,23 @@
+.child{
+    height: 125px;
+    width: 125px;
+    background: rebeccapurple;
+    position: absolute;
+    left: 30px;
+}
+
+.grandparent{
+    position: relative;
+    border: 2px solid red;
+    height:400px;
+    width: 400px;
+
+}
+
+.parent{
+    /* position: absolute; */
+    border: 3px solid burlywood;
+    margin-left: 100px;
+    height: 300px;
+    width: 300px;
+}
